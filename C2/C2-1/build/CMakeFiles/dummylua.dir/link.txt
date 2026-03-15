@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/dummylua.dir/main.c.o CMakeFiles/dummylua.dir/common/luamem.c.o CMakeFiles/dummylua.dir/common/luaobject.c.o CMakeFiles/dummylua.dir/common/luastate.c.o CMakeFiles/dummylua.dir/clib/luaaux.c.o CMakeFiles/dummylua.dir/vm/luado.c.o CMakeFiles/dummylua.dir/test/p1_test.c.o -o dummylua

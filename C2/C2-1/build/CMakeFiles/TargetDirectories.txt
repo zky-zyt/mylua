@@ -1,0 +1,3 @@
+/home/zky/compile_lua/C2/C2-1/build/CMakeFiles/dummylua.dir
+/home/zky/compile_lua/C2/C2-1/build/CMakeFiles/edit_cache.dir
+/home/zky/compile_lua/C2/C2-1/build/CMakeFiles/rebuild_cache.dir
